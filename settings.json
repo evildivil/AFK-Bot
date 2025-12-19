@@ -6,8 +6,8 @@
   },
 
   "server": {
-    "ip": "Tyrox_x.aternos.me", 
-    "port": 48211,   
+    "ip": "SUG1.aternos.me:49783", 
+    "port": 49783,   
     "version": "1.12.1"   
   },
 
